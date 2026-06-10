@@ -77,8 +77,6 @@ python -m eagle.eval_safim_qwen25 \
 
 ## Experimental Results
 
-The following summaries are condensed from the experiments in `chapter4_thuc_nghiem.tex` and the two aggregate tables in `tong_hop_table.tex`.
-
 ### HumanEval Speedup and Acceptance Rate
 
 | Size | Variant | Temp 0 Speedup | Temp 0 Accept. | Temp 1 Speedup | Temp 1 Accept. |
@@ -112,9 +110,3 @@ The following summaries are condensed from the experiments in `chapter4_thuc_ngh
 | 7B | Draft | 1.16 | 10.27% | 1.16 | 10.57% | 1.00 | 7.37% | 0.97 | 6.89% | 1.25 | 11.69% | 1.07 | 9.37% |
 | 7B | Context | **1.21** | **11.24%** | **1.21** | **11.45%** | **1.04** | **8.13%** | 0.98 | **7.17%** | **1.32** | **12.97%** | **1.12** | **10.42%** |
 | 7B | Delta | 1.14 | 10.13% | 1.18 | 11.01% | 1.00 | 7.60% | 0.97 | 7.09% | 1.27 | 12.37% | 1.07 | 9.60% |
-
-## Notes
-
-- `report/` is excluded because it contains the thesis source and figures rather than runtime code.
-- `*.jsonl` and `*.jsonl.gz` are excluded to avoid publishing raw datasets, generated completions, and benchmark sample files.
-- Large model checkpoints and generated outputs should be kept outside Git and recreated from scripts.
