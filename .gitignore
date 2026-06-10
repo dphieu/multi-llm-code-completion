@@ -1,0 +1,15 @@
+*.jsonl
+*.jsonl.gz
+summary.json
+*.csv
+
+report/
+test.txt
+
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+output/
+checkpoints/
+runs/
+wandb/

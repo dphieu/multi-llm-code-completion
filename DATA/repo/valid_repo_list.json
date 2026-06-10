@@ -1,0 +1,1098 @@
+[
+    {
+        "name": "deepseek-ai/DeepSeek-V3",
+        "url": "https://github.com/deepseek-ai/DeepSeek-V3",
+        "stars": 100051,
+        "license": "mit",
+        "created_at": "2024-12-26T09:52:40Z",
+        "last_push": "2025-08-28T03:24:37Z",
+        "languages": [
+            {
+                "name": "Python",
+                "size": 57381
+            }
+        ]
+    },
+    {
+        "name": "microsoft/markitdown",
+        "url": "https://github.com/microsoft/markitdown",
+        "stars": 82227,
+        "license": "mit",
+        "created_at": "2024-11-13T19:56:40Z",
+        "last_push": "2025-10-20T23:07:42Z",
+        "languages": [
+            {
+                "name": "Python",
+                "size": 216567
+            },
+            {
+                "name": "Dockerfile",
+                "size": 1254
+            }
+        ]
+    },
+    {
+        "name": "browser-use/browser-use",
+        "url": "https://github.com/browser-use/browser-use",
+        "stars": 71904,
+        "license": "mit",
+        "created_at": "2024-10-31T16:00:56Z",
+        "last_push": "2025-10-29T04:39:20Z",
+        "languages": [
+            {
+                "name": "Python",
+                "size": 1987047
+            },
+            {
+                "name": "HTML",
+                "size": 11400
+            },
+            {
+                "name": "Dockerfile",
+                "size": 11201
+            },
+            {
+                "name": "Shell",
+                "size": 10895
+            }
+        ]
+    },
+    {
+        "name": "unclecode/crawl4ai",
+        "url": "https://github.com/unclecode/crawl4ai",
+        "stars": 55176,
+        "license": "apache-2.0",
+        "created_at": "2024-05-09T09:48:50Z",
+        "last_push": "2025-10-29T10:00:13Z",
+        "languages": [
+            {
+                "name": "Python",
+                "size": 2800332
+            },
+            {
+                "name": "JavaScript",
+                "size": 10278
+            },
+            {
+                "name": "Shell",
+                "size": 8922
+            },
+            {
+                "name": "Dockerfile",
+                "size": 5956
+            }
+        ]
+    },
+    {
+        "name": "FoundationAgents/OpenManus",
+        "url": "https://github.com/FoundationAgents/OpenManus",
+        "stars": 50556,
+        "license": "mit",
+        "created_at": "2025-03-06T14:08:14Z",
+        "last_push": "2025-10-29T03:40:08Z",
+        "languages": [
+            {
+                "name": "Python",
+                "size": 465045
+            },
+            {
+                "name": "TypeScript",
+                "size": 9898
+            },
+            {
+                "name": "Dockerfile",
+                "size": 305
+            }
+        ]
+    },
+    {
+        "name": "xai-org/grok-1",
+        "url": "https://github.com/xai-org/grok-1",
+        "stars": 50538,
+        "license": "apache-2.0",
+        "created_at": "2024-03-17T08:53:38Z",
+        "last_push": "2024-08-30T04:17:25Z",
+        "languages": [
+            {
+                "name": "Python",
+                "size": 77280
+            }
+        ]
+    },
+    {
+        "name": "harry0703/MoneyPrinterTurbo",
+        "url": "https://github.com/harry0703/MoneyPrinterTurbo",
+        "stars": 47379,
+        "license": "mit",
+        "created_at": "2024-03-11T02:57:34Z",
+        "last_push": "2025-06-11T06:34:54Z",
+        "languages": [
+            {
+                "name": "Python",
+                "size": 200214
+            },
+            {
+                "name": "Dockerfile",
+                "size": 1488
+            },
+            {
+                "name": "HTML",
+                "size": 689
+            },
+            {
+                "name": "Shell",
+                "size": 433
+            },
+            {
+                "name": "Batchfile",
+                "size": 240
+            }
+        ]
+    },
+    {
+        "name": "docling-project/docling",
+        "url": "https://github.com/docling-project/docling",
+        "stars": 42563,
+        "license": "mit",
+        "created_at": "2024-07-09T07:50:26Z",
+        "last_push": "2025-10-29T10:38:14Z",
+        "languages": [
+            {
+                "name": "Python",
+                "size": 1117837
+            },
+            {
+                "name": "Shell",
+                "size": 12928
+            },
+            {
+                "name": "Dockerfile",
+                "size": 3968
+            }
+        ]
+    },
+    {
+        "name": "jingyaogong/minimind",
+        "url": "https://github.com/jingyaogong/minimind",
+        "stars": 31991,
+        "license": "apache-2.0",
+        "created_at": "2024-07-27T04:34:12Z",
+        "last_push": "2025-10-29T04:13:31Z",
+        "languages": [
+            {
+                "name": "Python",
+                "size": 192986
+            }
+        ]
+    },
+    {
+        "name": "microsoft/graphrag",
+        "url": "https://github.com/microsoft/graphrag",
+        "stars": 28900,
+        "license": "mit",
+        "created_at": "2024-03-27T17:57:52Z",
+        "last_push": "2025-10-27T21:10:57Z",
+        "languages": [
+            {
+                "name": "Python",
+                "size": 1412976
+            },
+            {
+                "name": "Jupyter Notebook",
+                "size": 56942
+            },
+            {
+                "name": "Dockerfile",
+                "size": 572
+            },
+            {
+                "name": "Shell",
+                "size": 508
+            }
+        ]
+    },
+    {
+        "name": "stanford-oval/storm",
+        "url": "https://github.com/stanford-oval/storm",
+        "stars": 27561,
+        "license": "mit",
+        "created_at": "2024-03-24T16:23:39Z",
+        "last_push": "2025-09-30T18:07:21Z",
+        "languages": [
+            {
+                "name": "Python",
+                "size": 455495
+            }
+        ]
+    },
+    {
+        "name": "huggingface/open-r1",
+        "url": "https://github.com/huggingface/open-r1",
+        "stars": 25582,
+        "license": "apache-2.0",
+        "created_at": "2025-01-24T15:44:11Z",
+        "last_push": "2025-09-08T12:43:38Z",
+        "languages": [
+            {
+                "name": "Python",
+                "size": 246704
+            },
+            {
+                "name": "Shell",
+                "size": 27724
+            },
+            {
+                "name": "Makefile",
+                "size": 1687
+            }
+        ]
+    },
+    {
+        "name": "black-forest-labs/flux",
+        "url": "https://github.com/black-forest-labs/flux",
+        "stars": 24565,
+        "license": "apache-2.0",
+        "created_at": "2024-08-01T09:04:19Z",
+        "last_push": "2025-07-31T13:58:55Z",
+        "languages": [
+            {
+                "name": "Python",
+                "size": 242457
+            }
+        ]
+    },
+    {
+        "name": "TauricResearch/TradingAgents",
+        "url": "https://github.com/TauricResearch/TradingAgents",
+        "stars": 23864,
+        "license": "apache-2.0",
+        "created_at": "2024-12-28T03:31:08Z",
+        "last_push": "2025-10-09T07:34:10Z",
+        "languages": [
+            {
+                "name": "Python",
+                "size": 231771
+            }
+        ]
+    },
+    {
+        "name": "huggingface/smolagents",
+        "url": "https://github.com/huggingface/smolagents",
+        "stars": 23657,
+        "license": "apache-2.0",
+        "created_at": "2024-12-05T11:28:04Z",
+        "last_push": "2025-10-28T16:55:08Z",
+        "languages": [
+            {
+                "name": "Python",
+                "size": 883956
+            },
+            {
+                "name": "Makefile",
+                "size": 326
+            }
+        ]
+    },
+    {
+        "name": "jlowin/fastmcp",
+        "url": "https://github.com/jlowin/fastmcp",
+        "stars": 19692,
+        "license": "apache-2.0",
+        "created_at": "2024-11-30T01:47:40Z",
+        "last_push": "2025-10-28T17:57:11Z",
+        "languages": [
+            {
+                "name": "Python",
+                "size": 3715990
+            },
+            {
+                "name": "Just",
+                "size": 921
+            }
+        ]
+    },
+    {
+        "name": "modelcontextprotocol/python-sdk",
+        "url": "https://github.com/modelcontextprotocol/python-sdk",
+        "stars": 19686,
+        "license": "mit",
+        "created_at": "2024-09-24T21:01:35Z",
+        "last_push": "2025-10-29T11:27:59Z",
+        "languages": [
+            {
+                "name": "Python",
+                "size": 1293149
+            }
+        ]
+    },
+    {
+        "name": "getzep/graphiti",
+        "url": "https://github.com/getzep/graphiti",
+        "stars": 19504,
+        "license": "apache-2.0",
+        "created_at": "2024-08-08T22:08:30Z",
+        "last_push": "2025-10-29T13:35:38Z",
+        "languages": [
+            {
+                "name": "Python",
+                "size": 916953
+            },
+            {
+                "name": "Dockerfile",
+                "size": 3879
+            },
+            {
+                "name": "Makefile",
+                "size": 1016
+            }
+        ]
+    },
+    {
+        "name": "wshobson/agents",
+        "url": "https://github.com/wshobson/agents",
+        "stars": 19293,
+        "license": "mit",
+        "created_at": "2025-07-24T23:28:14Z",
+        "last_push": "2025-10-24T01:05:09Z",
+        "languages": [
+            {
+                "name": "Python",
+                "size": 12672
+            },
+            {
+                "name": "Shell",
+                "size": 6506
+            }
+        ]
+    },
+    {
+        "name": "nari-labs/dia",
+        "url": "https://github.com/nari-labs/dia",
+        "stars": 18704,
+        "license": "apache-2.0",
+        "created_at": "2025-04-19T07:15:57Z",
+        "last_push": "2025-07-06T14:48:04Z",
+        "languages": [
+            {
+                "name": "Python",
+                "size": 118610
+            }
+        ]
+    },
+    {
+        "name": "deepseek-ai/DeepSeek-OCR",
+        "url": "https://github.com/deepseek-ai/DeepSeek-OCR",
+        "stars": 18454,
+        "license": "mit",
+        "created_at": "2025-10-17T06:14:27Z",
+        "last_push": "2025-10-25T02:43:18Z",
+        "languages": [
+            {
+                "name": "Python",
+                "size": 113538
+            }
+        ]
+    },
+    {
+        "name": "camel-ai/owl",
+        "url": "https://github.com/camel-ai/owl",
+        "stars": 18258,
+        "license": "None",
+        "created_at": "2025-03-03T15:42:51Z",
+        "last_push": "2025-09-24T09:16:23Z",
+        "languages": [
+            {
+                "name": "Python",
+                "size": 546014
+            },
+            {
+                "name": "Shell",
+                "size": 16575
+            },
+            {
+                "name": "Batchfile",
+                "size": 14707
+            },
+            {
+                "name": "Dockerfile",
+                "size": 3612
+            }
+        ]
+    },
+    {
+        "name": "SWE-agent/SWE-agent",
+        "url": "https://github.com/SWE-agent/SWE-agent",
+        "stars": 17668,
+        "license": "mit",
+        "created_at": "2024-04-02T04:09:47Z",
+        "last_push": "2025-10-27T21:14:40Z",
+        "languages": [
+            {
+                "name": "Python",
+                "size": 626136
+            },
+            {
+                "name": "JavaScript",
+                "size": 10968
+            },
+            {
+                "name": "CSS",
+                "size": 9035
+            },
+            {
+                "name": "Shell",
+                "size": 5339
+            },
+            {
+                "name": "C++",
+                "size": 3405
+            },
+            {
+                "name": "Perl",
+                "size": 1876
+            },
+            {
+                "name": "Dockerfile",
+                "size": 1724
+            },
+            {
+                "name": "HTML",
+                "size": 1526
+            },
+            {
+                "name": "C",
+                "size": 1330
+            }
+        ]
+    },
+    {
+        "name": "deepseek-ai/Janus",
+        "url": "https://github.com/deepseek-ai/Janus",
+        "stars": 17599,
+        "license": "mit",
+        "created_at": "2024-10-18T03:48:16Z",
+        "last_push": "2025-02-01T07:58:29Z",
+        "languages": [
+            {
+                "name": "Python",
+                "size": 196127
+            },
+            {
+                "name": "Makefile",
+                "size": 3069
+            }
+        ]
+    },
+    {
+        "name": "FunAudioLLM/CosyVoice",
+        "url": "https://github.com/FunAudioLLM/CosyVoice",
+        "stars": 17027,
+        "license": "apache-2.0",
+        "created_at": "2024-07-03T02:59:22Z",
+        "last_push": "2025-10-21T07:30:45Z",
+        "languages": [
+            {
+                "name": "Python",
+                "size": 669498
+            },
+            {
+                "name": "Shell",
+                "size": 16775
+            },
+            {
+                "name": "Dockerfile",
+                "size": 2816
+            }
+        ]
+    },
+    {
+        "name": "openai/openai-agents-python",
+        "url": "https://github.com/openai/openai-agents-python",
+        "stars": 16909,
+        "license": "mit",
+        "created_at": "2025-03-11T03:42:36Z",
+        "last_push": "2025-10-29T04:15:48Z",
+        "languages": [
+            {
+                "name": "Python",
+                "size": 1958367
+            },
+            {
+                "name": "Makefile",
+                "size": 1219
+            }
+        ]
+    },
+    {
+        "name": "google/langextract",
+        "url": "https://github.com/google/langextract",
+        "stars": 16678,
+        "license": "apache-2.0",
+        "created_at": "2025-07-08T20:46:06Z",
+        "last_push": "2025-10-04T23:13:19Z",
+        "languages": [
+            {
+                "name": "Python",
+                "size": 707275
+            },
+            {
+                "name": "Shell",
+                "size": 3364
+            },
+            {
+                "name": "Dockerfile",
+                "size": 214
+            }
+        ]
+    },
+    {
+        "name": "Alibaba-NLP/DeepResearch",
+        "url": "https://github.com/Alibaba-NLP/DeepResearch",
+        "stars": 16513,
+        "license": "apache-2.0",
+        "created_at": "2025-01-09T11:07:35Z",
+        "last_push": "2025-10-29T08:14:56Z",
+        "languages": [
+            {
+                "name": "Python",
+                "size": 421556
+            },
+            {
+                "name": "Shell",
+                "size": 14631
+            }
+        ]
+    },
+    {
+        "name": "raga-ai-hub/RagaAI-Catalyst",
+        "url": "https://github.com/raga-ai-hub/RagaAI-Catalyst",
+        "stars": 16043,
+        "license": "apache-2.0",
+        "created_at": "2024-08-26T12:13:15Z",
+        "last_push": "2025-10-22T19:57:43Z",
+        "languages": [
+            {
+                "name": "Python",
+                "size": 902970
+            },
+            {
+                "name": "Jupyter Notebook",
+                "size": 205921
+            }
+        ]
+    },
+    {
+        "name": "lllyasviel/FramePack",
+        "url": "https://github.com/lllyasviel/FramePack",
+        "stars": 16041,
+        "license": "apache-2.0",
+        "created_at": "2025-04-12T14:45:22Z",
+        "last_push": "2025-10-16T01:28:50Z",
+        "languages": [
+            {
+                "name": "Python",
+                "size": 121980
+            }
+        ]
+    },
+    {
+        "name": "Huanshere/VideoLingo",
+        "url": "https://github.com/Huanshere/VideoLingo",
+        "stars": 15172,
+        "license": "apache-2.0",
+        "created_at": "2024-08-09T11:19:52Z",
+        "last_push": "2025-05-18T05:45:09Z",
+        "languages": [
+            {
+                "name": "Python",
+                "size": 229582
+            },
+            {
+                "name": "Jupyter Notebook",
+                "size": 93439
+            },
+            {
+                "name": "Dockerfile",
+                "size": 2125
+            },
+            {
+                "name": "Batchfile",
+                "size": 222
+            }
+        ]
+    },
+    {
+        "name": "browser-use/web-ui",
+        "url": "https://github.com/browser-use/web-ui",
+        "stars": 15085,
+        "license": "mit",
+        "created_at": "2025-01-02T01:29:44Z",
+        "last_push": "2025-08-31T14:16:34Z",
+        "languages": [
+            {
+                "name": "Python",
+                "size": 218371
+            },
+            {
+                "name": "Dockerfile",
+                "size": 2339
+            }
+        ]
+    },
+    {
+        "name": "volcengine/verl",
+        "url": "https://github.com/volcengine/verl",
+        "stars": 14881,
+        "license": "apache-2.0",
+        "created_at": "2024-10-31T06:11:15Z",
+        "last_push": "2025-10-29T10:58:29Z",
+        "languages": [
+            {
+                "name": "Python",
+                "size": 4665372
+            },
+            {
+                "name": "Shell",
+                "size": 456388
+            },
+            {
+                "name": "Roff",
+                "size": 22601
+            },
+            {
+                "name": "Jinja",
+                "size": 5927
+            }
+        ]
+    },
+    {
+        "name": "Wan-Video/Wan2.1",
+        "url": "https://github.com/Wan-Video/Wan2.1",
+        "stars": 14572,
+        "license": "apache-2.0",
+        "created_at": "2025-02-25T11:49:33Z",
+        "last_push": "2025-07-17T07:31:19Z",
+        "languages": [
+            {
+                "name": "Python",
+                "size": 404042
+            },
+            {
+                "name": "Shell",
+                "size": 5476
+            },
+            {
+                "name": "Makefile",
+                "size": 94
+            }
+        ]
+    },
+    {
+        "name": "resemble-ai/chatterbox",
+        "url": "https://github.com/resemble-ai/chatterbox",
+        "stars": 14306,
+        "license": "mit",
+        "created_at": "2025-04-23T08:16:38Z",
+        "last_push": "2025-09-25T05:04:49Z",
+        "languages": [
+            {
+                "name": "Python",
+                "size": 327223
+            }
+        ]
+    },
+    {
+        "name": "SesameAILabs/csm",
+        "url": "https://github.com/SesameAILabs/csm",
+        "stars": 14230,
+        "license": "apache-2.0",
+        "created_at": "2025-02-26T15:38:54Z",
+        "last_push": "2025-05-27T12:21:52Z",
+        "languages": [
+            {
+                "name": "Python",
+                "size": 21085
+            }
+        ]
+    },
+    {
+        "name": "google/adk-python",
+        "url": "https://github.com/google/adk-python",
+        "stars": 14090,
+        "license": "apache-2.0",
+        "created_at": "2025-04-01T20:44:40Z",
+        "last_push": "2025-10-29T06:03:51Z",
+        "languages": [
+            {
+                "name": "Python",
+                "size": 6052629
+            },
+            {
+                "name": "HTML",
+                "size": 72355
+            },
+            {
+                "name": "Shell",
+                "size": 2139
+            },
+            {
+                "name": "JavaScript",
+                "size": 1769
+            }
+        ]
+    },
+    {
+        "name": "ahujasid/blender-mcp",
+        "url": "https://github.com/ahujasid/blender-mcp",
+        "stars": 13982,
+        "license": "mit",
+        "created_at": "2025-03-07T09:58:58Z",
+        "last_push": "2025-10-20T11:26:25Z",
+        "languages": [
+            {
+                "name": "Python",
+                "size": 118641
+            }
+        ]
+    },
+    {
+        "name": "SWivid/F5-TTS",
+        "url": "https://github.com/SWivid/F5-TTS",
+        "stars": 13499,
+        "license": "mit",
+        "created_at": "2024-10-08T13:36:55Z",
+        "last_push": "2025-10-27T14:39:05Z",
+        "languages": [
+            {
+                "name": "Python",
+                "size": 484259
+            },
+            {
+                "name": "Shell",
+                "size": 11548
+            },
+            {
+                "name": "Dockerfile",
+                "size": 865
+            }
+        ]
+    },
+    {
+        "name": "astral-sh/ty",
+        "url": "https://github.com/astral-sh/ty",
+        "stars": 13135,
+        "license": "mit",
+        "created_at": "2025-05-02T16:37:51Z",
+        "last_push": "2025-10-28T12:16:06Z",
+        "languages": [
+            {
+                "name": "Python",
+                "size": 10596
+            },
+            {
+                "name": "Shell",
+                "size": 1732
+            },
+            {
+                "name": "Dockerfile",
+                "size": 1442
+            }
+        ]
+    },
+    {
+        "name": "pydantic/pydantic-ai",
+        "url": "https://github.com/pydantic/pydantic-ai",
+        "stars": 13099,
+        "license": "mit",
+        "created_at": "2024-06-21T15:55:04Z",
+        "last_push": "2025-10-28T23:19:04Z",
+        "languages": [
+            {
+                "name": "Python",
+                "size": 5593140
+            },
+            {
+                "name": "Makefile",
+                "size": 5762
+            },
+            {
+                "name": "TypeScript",
+                "size": 5695
+            }
+        ]
+    },
+    {
+        "name": "Jiayi-Pan/TinyZero",
+        "url": "https://github.com/Jiayi-Pan/TinyZero",
+        "stars": 12325,
+        "license": "apache-2.0",
+        "created_at": "2025-01-21T16:49:12Z",
+        "last_push": "2025-04-24T21:58:07Z",
+        "languages": [
+            {
+                "name": "Python",
+                "size": 810562
+            },
+            {
+                "name": "Shell",
+                "size": 15526
+            }
+        ]
+    },
+    {
+        "name": "hsliuping/TradingAgents-CN",
+        "url": "https://github.com/hsliuping/TradingAgents-CN",
+        "stars": 11825,
+        "license": "apache-2.0",
+        "created_at": "2025-06-26T07:45:09Z",
+        "last_push": "2025-10-29T11:20:25Z",
+        "languages": [
+            {
+                "name": "Python",
+                "size": 3704056
+            },
+            {
+                "name": "PowerShell",
+                "size": 108705
+            },
+            {
+                "name": "Shell",
+                "size": 32429
+            },
+            {
+                "name": "Batchfile",
+                "size": 20934
+            },
+            {
+                "name": "JavaScript",
+                "size": 5452
+            },
+            {
+                "name": "Dockerfile",
+                "size": 1966
+            }
+        ]
+    },
+    {
+        "name": "The-Pocket/PocketFlow-Tutorial-Codebase-Knowledge",
+        "url": "https://github.com/The-Pocket/PocketFlow-Tutorial-Codebase-Knowledge",
+        "stars": 11655,
+        "license": "mit",
+        "created_at": "2025-04-02T20:56:33Z",
+        "last_push": "2025-10-24T00:27:34Z",
+        "languages": [
+            {
+                "name": "Python",
+                "size": 76492
+            },
+            {
+                "name": "Dockerfile",
+                "size": 281
+            }
+        ]
+    },
+    {
+        "name": "WEIFENG2333/VideoCaptioner",
+        "url": "https://github.com/WEIFENG2333/VideoCaptioner",
+        "stars": 11272,
+        "license": "gpl-3.0",
+        "created_at": "2024-10-31T03:06:23Z",
+        "last_push": "2025-10-27T13:04:45Z",
+        "languages": [
+            {
+                "name": "Python",
+                "size": 628086
+            },
+            {
+                "name": "Shell",
+                "size": 1975
+            },
+            {
+                "name": "Dockerfile",
+                "size": 1595
+            },
+            {
+                "name": "Batchfile",
+                "size": 961
+            }
+        ]
+    },
+    {
+        "name": "tadata-org/fastapi_mcp",
+        "url": "https://github.com/tadata-org/fastapi_mcp",
+        "stars": 10954,
+        "license": "mit",
+        "created_at": "2025-03-08T11:15:43Z",
+        "last_push": "2025-10-13T15:04:14Z",
+        "languages": [
+            {
+                "name": "Python",
+                "size": 191014
+            }
+        ]
+    },
+    {
+        "name": "Wan-Video/Wan2.2",
+        "url": "https://github.com/Wan-Video/Wan2.2",
+        "stars": 10867,
+        "license": "apache-2.0",
+        "created_at": "2025-07-28T08:17:01Z",
+        "last_push": "2025-10-12T03:07:45Z",
+        "languages": [
+            {
+                "name": "Python",
+                "size": 714681
+            },
+            {
+                "name": "Shell",
+                "size": 5774
+            },
+            {
+                "name": "Makefile",
+                "size": 80
+            }
+        ]
+    },
+    {
+        "name": "microsoft/TRELLIS",
+        "url": "https://github.com/microsoft/TRELLIS",
+        "stars": 10856,
+        "license": "mit",
+        "created_at": "2024-12-02T05:44:19Z",
+        "last_push": "2025-08-05T13:50:35Z",
+        "languages": [
+            {
+                "name": "Python",
+                "size": 612907
+            },
+            {
+                "name": "Shell",
+                "size": 11698
+            }
+        ]
+    },
+    {
+        "name": "SparkAudio/Spark-TTS",
+        "url": "https://github.com/SparkAudio/Spark-TTS",
+        "stars": 10651,
+        "license": "apache-2.0",
+        "created_at": "2025-02-25T01:29:36Z",
+        "last_push": "2025-04-09T10:18:00Z",
+        "languages": [
+            {
+                "name": "Python",
+                "size": 223079
+            },
+            {
+                "name": "Shell",
+                "size": 10618
+            }
+        ]
+    },
+    {
+        "name": "Olow304/memvid",
+        "url": "https://github.com/Olow304/memvid",
+        "stars": 10199,
+        "license": "mit",
+        "created_at": "2025-05-27T16:01:08Z",
+        "last_push": "2025-10-12T14:03:06Z",
+        "languages": [
+            {
+                "name": "Python",
+                "size": 135376
+            },
+            {
+                "name": "Makefile",
+                "size": 5072
+            },
+            {
+                "name": "Shell",
+                "size": 4441
+            },
+            {
+                "name": "Dockerfile",
+                "size": 784
+            }
+        ]
+    },
+    {
+        "name": "bytedance/trae-agent",
+        "url": "https://github.com/bytedance/trae-agent",
+        "stars": 9797,
+        "license": "mit",
+        "created_at": "2025-06-13T12:05:15Z",
+        "last_push": "2025-09-24T02:58:02Z",
+        "languages": [
+            {
+                "name": "Python",
+                "size": 503944
+            },
+            {
+                "name": "Makefile",
+                "size": 1902
+            },
+            {
+                "name": "Shell",
+                "size": 1212
+            }
+        ]
+    },
+    {
+        "name": "HKUDS/RAG-Anything",
+        "url": "https://github.com/HKUDS/RAG-Anything",
+        "stars": 9729,
+        "license": "mit",
+        "created_at": "2025-06-06T06:47:29Z",
+        "last_push": "2025-10-20T07:46:31Z",
+        "languages": [
+            {
+                "name": "Python",
+                "size": 325643
+            }
+        ]
+    },
+    {
+        "name": "chengazhen/cursor-auto-free",
+        "url": "https://github.com/chengazhen/cursor-auto-free",
+        "stars": 9624,
+        "license": "None",
+        "created_at": "2024-12-28T14:22:25Z",
+        "last_push": "2025-10-14T03:10:06Z",
+        "languages": [
+            {
+                "name": "Python",
+                "size": 92560
+            },
+            {
+                "name": "Shell",
+                "size": 1274
+            },
+            {
+                "name": "Batchfile",
+                "size": 700
+            },
+            {
+                "name": "JavaScript",
+                "size": 372
+            }
+        ]
+    },
+    {
+        "name": "langchain-ai/open_deep_research",
+        "url": "https://github.com/langchain-ai/open_deep_research",
+        "stars": 9354,
+        "license": "mit",
+        "created_at": "2024-11-20T17:37:22Z",
+        "last_push": "2025-08-27T03:59:01Z",
+        "languages": [
+            {
+                "name": "Python",
+                "size": 294668
+            },
+            {
+                "name": "Jupyter Notebook",
+                "size": 128891
+            }
+        ]
+    }
+]
